@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finora - Financial Consultant | Amit Jain</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed top-0 w-full z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-finora rounded-full flex items-center justify-center">
+                    <i class="fas fa-leaf text-white text-lg"></i>
+                </div>
+                <div class="text-2xl font-bold text-finora">Finora</div>
+            </div>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#home" class="text-gray-700 hover:text-finora transition">Home</a></li>
+                <li><a href="#about" class="text-gray-700 hover:text-finora transition">About</a></li>
+                <li><a href="#services" class="text-gray-700 hover:text-finora transition">Services</a></li>
+                <li><a href="#expertise" class="text-gray-700 hover:text-finora transition">Expertise</a></li>
+                <li><a href="#contact" class="text-gray-700 hover:text-finora transition">Contact</a></li>
+            </ul>
+            <button id="menu-btn" class="md:hidden">
+                <i class="fas fa-bars text-2xl text-finora"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-4 pb-4">
+            <ul class="space-y-2">
+                <li><a href="#home" class="block text-gray-700 hover:text-finora transition">Home</a></li>
+                <li><a href="#about" class="block text-gray-700 hover:text-finora transition">About</a></li>
+                <li><a href="#services" class="block text-gray-700 hover:text-finora transition">Services</a></li>
+                <li><a href="#expertise" class="block text-gray-700 hover:text-finora transition">Expertise</a></li>
+                <li><a href="#contact" class="block text-gray-700 hover:text-finora transition">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white py-20 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6">Secure Today. Build Tomorrow.</h1>
+                    <p class="text-xl mb-8">Your trusted partner in financial protection and wealth growth. From life
+                        and health insurance to smart investment solutions, we help you safeguard what matters most
+                        while planning for a brighter future.</p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="tel:+919582577743"
+                            class="bg-white text-green-600 py-3 px-8 rounded-full text-lg font-semibold hover:bg-gray-100 transition flex items-center justify-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            Call Now
+                        </a>
+                        <a href="mailto:amit.finora@gmail.com"
+                            class="bg-transparent border-2 border-white text-white py-3 px-8 rounded-full text-lg font-semibold hover:bg-white hover:text-green-600 transition flex items-center justify-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            Get Consultation
+                        </a>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <div class="hero-image">
+                        <img src="savings-bro.svg" alt="Financial Security Illustration">
+                    </div>
+                </div>
+                <div>
+                    <p class="text-white-600">
+                        Not sure where to start?
+                        <a href="quiz.html"
+                            class="inline-flex items-center px-3 py-1.5 text-sm font-medium text-green-600 bg-white border border-green-500 rounded-full hover:bg-green-50 transition">
+                            <i class="fas fa-search mr-1 text-xs"></i>
+                            Take the Quiz
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="text-center">
+                        <div class="sec-image">
+                            <img src="insurance-amico.svg" alt="Financial Security Illustration">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-4xl font-bold mb-6 text-gray-800">About Us</h2>
+                    <p class="text-gray-600 mb-3">Hi, I’m Amit Jain, the founder of Finora.</p>
+                    <p class="text-gray-600 mb-3">I started Finora with a simple mission – to make insurance and
+                        investment decisions clear, simple, and stress-free for everyone.</p>
+                    <p class="text-gray-600 mb-3">Over the years, I realized that most people feel overwhelmed when it
+                        comes to financial planning. Policies are filled with fine print, investments look complicated,
+                        and advice often feels biased. That’s where Finora is different.</p>
+                    <p class="text-gray-600 mb-6">At Finora, I combine trusted financial expertise with a personal
+                        advisory approach. I work closely with individuals, families, and businesses to:</p>
+
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-finora mr-3"></i>
+                            <span>Protect what matters most through the right insurance solutions</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-finora mr-3"></i>
+                            <span>Build wealth with smart, long-term investment strategies</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-finora mr-3"></i>
+                            <span>Simplify complex financial terms into clear, actionable guidance</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6"></p>
+                    <p class="text-gray-600 mb-3">My goal is not just to sell a policy or an investment plan—it’s to
+                        help you build a secure foundation for today and a prosperous future for tomorrow.</p>
+                    <p class="text-gray-600 mb-3">If you’re looking for someone who listens, understands your goals, and
+                        guides you every step of the way—welcome to Finora.</p>
+                    <p class="text-gray-600 mb-6"></p>
+                    <h3 class="text-xl text-finora font-semibold">Amit Jain</h3>
+                    <p>Founder, Finora</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-finora-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-gray-800">Our Services</h2>
+                <p class="text-xl text-gray-600">Your trusted guide to smarter investments, secure insurance, and
+                    stress-free retirement.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg card-hover text-center">
+                    <div class="w-16 h-16 bg-finora rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-pie text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Investment Planning</h3>
+                    <p class="text-gray-600 mb-4">Grow your wealth with smart, diversified portfolios and risk-managed
+                        strategies tailored to your goals.</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1f65b0b7-b81f-4c5f-a207-115e12bcb024.png"
+                        alt="Investment portfolio charts and graphs showing growth trends with various financial instruments like stocks, bonds, and mutual funds"
+                        class="mx-auto rounded" />
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg card-hover text-center">
+                    <div class="w-16 h-16 bg-finora rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-umbrella text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Insurance Advisory</h3>
+                    <p class="text-gray-600 mb-4">Protect your family, health, and assets with clear, comprehensive
+                        insurance solutions you can trust.</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/59ee03d6-b6f9-48cb-91dc-9f26462bd3f4.png"
+                        alt="Insurance policy documents with protection symbols covering family, health, life, and property insurance options"
+                        class="mx-auto rounded" />
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg card-hover text-center">
+                    <div class="w-16 h-16 bg-finora rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-piggy-bank text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Retirement Planning</h3>
+                    <p class="text-gray-600 mb-4">Plan today for a worry-free tomorrow with structured retirement and
+                        pension plans that secure your golden years.</p>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/49d4e787-bed4-4484-9319-79bfa5890c63.png"
+                        alt="Retirement planning illustration with elderly couple enjoying their golden years, surrounded by financial security symbols and savings accounts"
+                        class="mx-auto rounded" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="expertise">
+        <div class="container">
+            <div class="heading">
+                <h2>Areas of Expertise</h2>
+                <p>Specialized guidance across key financial domains—clear, simple, and tailored to you.</p>
+            </div>
+
+            <div class="grid">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="icon"><i class="fas fa-shield-alt text-4xl text-finora mb-4"></i></div>
+                    <h3>Life Insurance</h3>
+                    <p>Protect your loved ones with tailored term and savings-linked plans that secure their future.</p>
+                    <a href="life.html" class="btn">Explore Life Cover</a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="icon"><i class="fa-solid fa-heart-pulse text-4xl text-finora mb-4"></i></div>
+                    <h3>Health Insurance</h3>
+                    <p>Choose the right coverage so medical bills never derail your goals—cashless and worry-free.</p>
+                    <a href="health.html" class="btn">Compare Health Plans</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="icon"><i class="fa-solid fa-house text-4xl text-finora mb-4"></i></div>
+                    <h3>General Insurance</h3>
+                    <p>Safeguard your home, vehicle, and business with comprehensive coverage against everyday risks.
+                    </p>
+                    <a href="general.html" class="btn">Protect Your Assets</a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="icon"><i class="fa-solid fa-coins text-4xl text-finora mb-4"></i></div>
+                    <h3>Financial Planning</h3>
+                    <p>Tax-smart strategies and goal-based investing that balance security with long-term growth.</p>
+                    <a href="planning.html" class="btn">Start a Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 finora-green text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Let's Discuss Your Financial Goals</h2>
+                <p class="text-xl">Ready to take control of your financial future? Get in touch today.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm opacity-80">Phone</p>
+                                <a href="tel:+919582577743" class="text-xl hover:underline">+91 - 9582577743</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm opacity-80">Email</p>
+                                <a href="mailto:amit.finora@gmail.com"
+                                    class="text-xl hover:underline">amit.finora@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-clock text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm opacity-80">Business Hours</p>
+                                <p class="text-xl">Mon - Fri: 10:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <div
+                            class="w-full h-64 bg-white/10 rounded-lg flex items-center justify-center backdrop-blur-sm">
+                            <div class="text-center">
+                                <i class="fas fa-handshake text-6xl text-white/80 mb-4"></i>
+                                <p class="text-lg text-white/80">Professional Consultation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-lg rounded-lg p-8">
+                    <h3 class="text-2xl font-semibold mb-6">Quick Contact</h3>
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <input type="text" id="name" placeholder="Your Name"
+                                class="w-full p-3 rounded bg-white/20 text-white placeholder-white/70 border border-white/30"
+                                required>
+                        </div>
+                        <div>
+                            <input type="email" id="email" placeholder="Your Email"
+                                class="w-full p-3 rounded bg-white/20 text-white placeholder-white/70 border border-white/30"
+                                required>
+                        </div>
+                        <div>
+                            <input type="tel" id="phone" placeholder="Your Phone"
+                                class="w-full p-3 rounded bg-white/20 text-white placeholder-white/70 border border-white/30">
+                        </div>
+                        <div>
+                            <textarea id="message" placeholder="Your Message" rows="4"
+                                class="w-full p-3 rounded bg-white/20 text-white placeholder-white/70 border border-white/30"
+                                required></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-white text-green-600 py-3 px-6 rounded font-semibold hover:bg-gray-100 transition">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-leaf text-white"></i>
+                        </div>
+                        <div class="text-xl font-bold">Finora</div>
+                    </div>
+                    <p class="text-gray-400">Your trusted partner for comprehensive financial planning and investment
+                        advisory services.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">About</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="#expertise" class="text-gray-400 hover:text-white transition">Expertise</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <p class="text-gray-400 mb-2">Amit Jain - Financial Consultant</p>
+                    <p class="text-gray-400 mb-2">Phone: <a href="tel:+919582577743" class="hover:text-white">+91 -
+                            9582577743</a></p>
+                    <p class="text-gray-400">Email: <a href="mailto:amit.finora@gmail.com"
+                            class="hover:text-white">amit.finora@gmail.com</a></p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">© 2025 Finora. All rights reserved. | Insurance & Investment Consultant - Amit
+                    Jain</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Contact form with mailto functionality
+        document.getElementById('contactForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const name = encodeURIComponent(document.getElementById('name').value);
+            const email = encodeURIComponent(document.getElementById('email').value);
+            const phone = encodeURIComponent(document.getElementById('phone').value);
+            const message = encodeURIComponent(document.getElementById('message').value);
+
+            const subject = `Financial Consultation Request from ${name}`;
+            const body = `Name: ${name}%0AEmail: ${email}%0APhone: ${phone}%0A%0AMessage:%0A${message}`;
+
+            window.location.href = `mailto:amit.finora@gmail.com?subject=${subject}&body=${body}`;
+
+            // Reset form after opening email client
+            setTimeout(() => {
+                document.getElementById('contactForm').reset();
+                alert('Your email client should open now. Please send the email to complete your inquiry.');
+            }, 1000);
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
